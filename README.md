@@ -3,6 +3,7 @@
 <img src="https://komarev.com/ghpvc/?username=DevZank&color=blue&style=for-the-badge&label=VISITAS" alt="Contador de visitas" />
 
 <hr>
+
   <p>
     <img src="https://readme-typing-svg.herokuapp.com?font=Fira%20Code&duration=3000&pause=500&color=F7F7F7&center=true&vCenter=true&width=435&lines=Ol%C3%A1%2C%20eu%20sou%20DevZank!%3BSeja%20bem-vindo%20ao%20meu%20perfil!" alt="Mensagem de apresentação" />
   </p>
