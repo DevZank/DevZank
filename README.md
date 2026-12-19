@@ -24,7 +24,6 @@
 <div align="center">
 
   <img height="180" src="https://streak-stats.demolab.com?user=DevZank&theme=graywhite&border_radius=16&locale=pt_BR&short_numbers=true&date_format=j%2Fn%5B%2FY%5D&mode=weekly" alt="GitHub Streak" />
-  <img height="180" src="https://github-readme-stats.shion.dev/api/top-langs/?username=DevZank&theme=graywhite&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Linguagens mais utilizadas" />
 
 </div>
 
