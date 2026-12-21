@@ -75,9 +75,3 @@
   <p>Para conhecer melhor minha experiência profissional, formação e certificações, visite meu LinkedIn (https://www.linkedin.com/in/isaacmjsilva/)</p>
 </div>
 
-
-<div align="center">
-  <br />
-  <sub>Obrigado pela visita! 🚀</sub>
-</div>
-
